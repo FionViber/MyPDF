@@ -2,7 +2,7 @@
 
 A browser-based PDF toolkit built from BentoPDF 2.8.12. Choose a tool, open a local file and download the result.
 
-[GitHub Pages](https://fionviber.github.io/MyPDF/) · [Cloudflare Pages](https://mypdf-zdf.pages.dev/)
+[Cloudflare Pages](https://mypdf-zdf.pages.dev/)
 
 The public application serves its PDF engines, Office converter, OCR worker and language data, fallback fonts and editor resources from its own origin. These assets download when required. A trusted timestamp or a deliberately configured remote provider may require a network service.
 
